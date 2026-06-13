@@ -3,6 +3,6 @@
     "mpdf/mpdf": "^8.3"
   },
   "scripts": {
-    "post-install-cmd": "node scripts/setup.js"
+    "post-install-cmd": "node .github/setup.js"
   }
 }
